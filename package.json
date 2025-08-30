@@ -1,0 +1,31 @@
+{
+  "name": "x-list-organizer",
+  "version": "1.0.0",
+  "description": "A tool for organizing and managing X (Twitter) lists and following",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/scrape-following.js",
+    "classify": "node scripts/classify-following.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "lists",
+    "automation",
+    "social-media"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "openai": "^5.16.0",
+    "puppeteer": "^24.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
